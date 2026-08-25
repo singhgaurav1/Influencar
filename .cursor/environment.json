@@ -1,0 +1,3 @@
+{
+  "install": "mkdir -p \"$HOME/.npm-global\"\nnpm install -g wrangler@latest --prefix \"$HOME/.npm-global\"\ngrep -q '.npm-global/bin' \"$HOME/.bashrc\" 2>/dev/null || echo 'export PATH=\"$HOME/.npm-global/bin:$PATH\"' >> \"$HOME/.bashrc\"\nnpx -y skills add cloudflare/skills --skill '*' --yes"
+}
